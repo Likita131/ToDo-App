@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="w-full h-screen bg-gradient-to-bl from-red-400 to-pink-600">
+    <main class="h-screen w-[40%] mx-auto flex items-center justify-center ">
+<div class="w-[75%] h-[90%] bg-pink-200 rounded-3xl">
+    <h3 class=" m-3 text-center font-sans font-extrabold">
+     ToDo app
+    </h3>
+    <div class="flex w-full px-5 gap-2 ">
+        <input  id="taskInput"class=" rounded-md border-2 w-[90%]" type= "text">
+        <button onClick="add()" class="bg-pink-400 px-2 rounded-md font-semibold"><i class="ri-sticky-note-add-fill"></i></button>
+    </div>
+    <div id="taskcontainer" class="bg-pink-300 mx-auto w-[90%] h-[80%] mt-5 rounded-lg flex flex-col gap-2 ">
+    </div>  
+        <script src="script.js"></script>
+
+</div>
+    </main>
+</body>
+</html>
